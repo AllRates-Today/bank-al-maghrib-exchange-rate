@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by Bank Al-Maghrib — 30 rates. Updated 2026-11-28.</summary>
+<summary>Table as text: published 2026-12-01 by Bank Al-Maghrib — 30 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | MAD | reference | 2.731 |
-| AUD | MAD | reference | 6.6893 |
-| BHD | MAD | reference | 26.6 |
-| BRL | MAD | reference | 1.7851 |
-| CAD | MAD | reference | 7.0436 |
-| CHF | MAD | reference | 12.007 |
-| CNY | MAD | reference | 1.5071 |
-| DKK | MAD | reference | 1.4711 |
-| DZD | MAD | reference | 0.07319 |
-| EGP | MAD | reference | 0.183 |
-| EUR | MAD | reference | 10.9949 |
-| GBP | MAD | reference | 13.164 |
-| GIP | MAD | reference | 13.164 |
-| INR | MAD | reference | 0.1079 |
-| JOD | MAD | reference | 14.148 |
-| JPY | MAD | reference | 0.062911 |
-| KWD | MAD | reference | 32.051 |
-| LYD | MAD | reference | 1.5643 |
-| MRU | MAD | reference | 0.24996 |
-| NOK | MAD | reference | 1.0306 |
-| OMR | MAD | reference | 26.055 |
-| QAR | MAD | reference | 2.7516 |
-| RUB | MAD | reference | 0.122 |
-| SAR | MAD | reference | 2.6739 |
-| SEK | MAD | reference | 0.98203 |
-| TND | MAD | reference | 3.3094 |
-| TRY | MAD | reference | 0.1975 |
-| USD | MAD | reference | 10.031 |
-| XOF | MAD | reference | 0.016762 |
-| ZAR | MAD | reference | 0.5782 |
+| AED | MAD | reference | 2.7411 |
+| AUD | MAD | reference | 6.6884 |
+| BHD | MAD | reference | 26.698 |
+| BRL | MAD | reference | 1.8073 |
+| CAD | MAD | reference | 7.0596 |
+| CHF | MAD | reference | 11.947 |
+| CNY | MAD | reference | 1.5112 |
+| DKK | MAD | reference | 1.468 |
+| DZD | MAD | reference | 0.07323 |
+| EGP | MAD | reference | 0.1859 |
+| EUR | MAD | reference | 10.9713 |
+| GBP | MAD | reference | 13.141 |
+| GIP | MAD | reference | 13.141 |
+| INR | MAD | reference | 0.1089 |
+| JOD | MAD | reference | 14.199 |
+| JPY | MAD | reference | 0.062959 |
+| KWD | MAD | reference | 32.107 |
+| LYD | MAD | reference | 1.5701 |
+| MRU | MAD | reference | 0.25088 |
+| NOK | MAD | reference | 1.0262 |
+| OMR | MAD | reference | 26.151 |
+| QAR | MAD | reference | 2.7618 |
+| RUB | MAD | reference | 0.1216 |
+| SAR | MAD | reference | 2.6826 |
+| SEK | MAD | reference | 0.98016 |
+| TND | MAD | reference | 3.3073 |
+| TRY | MAD | reference | 0.198 |
+| USD | MAD | reference | 10.068 |
+| XOF | MAD | reference | 0.016725 |
+| ZAR | MAD | reference | 0.5796 |
 
 </details>
 
